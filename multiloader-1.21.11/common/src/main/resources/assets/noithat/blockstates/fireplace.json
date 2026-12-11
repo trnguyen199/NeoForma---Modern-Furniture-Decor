@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=true": {"model": "noithat:block/fireplace_lit"},
+    "facing=east,lit=true": {"model": "noithat:block/fireplace_lit", "y": 90},
+    "facing=south,lit=true": {"model": "noithat:block/fireplace_lit", "y": 180},
+    "facing=west,lit=true": {"model": "noithat:block/fireplace_lit", "y": 270},
+    "facing=north,lit=false": {"model": "noithat:block/fireplace_unlit"},
+    "facing=east,lit=false": {"model": "noithat:block/fireplace_unlit", "y": 90},
+    "facing=south,lit=false": {"model": "noithat:block/fireplace_unlit", "y": 180},
+    "facing=west,lit=false": {"model": "noithat:block/fireplace_unlit", "y": 270}
+  }
+}

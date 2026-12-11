@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/fabric_curtain",
+    "rod": "noithat:block/brass_metal",
+    "curtain": "noithat:block/fabric_curtain"
+  },
+  "elements": [
+    {
+      "from": [0, 14.5, 12.5],
+      "to": [16, 15.8, 14.5],
+      "faces": {
+        "north": {"texture": "#rod"},
+        "east": {"texture": "#rod"},
+        "south": {"texture": "#rod"},
+        "west": {"texture": "#rod"},
+        "up": {"texture": "#rod"},
+        "down": {"texture": "#rod"}
+      }
+    },
+    {
+      "from": [0, 0, 12.5],
+      "to": [4, 14.5, 15],
+      "faces": {
+        "north": {"texture": "#curtain", "tintindex": 0},
+        "east": {"texture": "#curtain", "tintindex": 0},
+        "south": {"texture": "#curtain", "tintindex": 0},
+        "west": {"texture": "#curtain", "tintindex": 0},
+        "up": {"texture": "#curtain", "tintindex": 0},
+        "down": {"texture": "#curtain", "tintindex": 0}
+      }
+    },
+    {
+      "from": [12, 0, 12.5],
+      "to": [16, 14.5, 15],
+      "faces": {
+        "north": {"texture": "#curtain", "tintindex": 0},
+        "east": {"texture": "#curtain", "tintindex": 0},
+        "south": {"texture": "#curtain", "tintindex": 0},
+        "west": {"texture": "#curtain", "tintindex": 0},
+        "up": {"texture": "#curtain", "tintindex": 0},
+        "down": {"texture": "#curtain", "tintindex": 0}
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,water_filled=false": {
+      "model": "noithat:block/vessel_stone_sink_empty"
+    },
+    "facing=east,water_filled=false": {
+      "model": "noithat:block/vessel_stone_sink_empty",
+      "y": 90
+    },
+    "facing=south,water_filled=false": {
+      "model": "noithat:block/vessel_stone_sink_empty",
+      "y": 180
+    },
+    "facing=west,water_filled=false": {
+      "model": "noithat:block/vessel_stone_sink_empty",
+      "y": 270
+    },
+    "facing=north,water_filled=true": {
+      "model": "noithat:block/vessel_stone_sink_filled"
+    },
+    "facing=east,water_filled=true": {
+      "model": "noithat:block/vessel_stone_sink_filled",
+      "y": 90
+    },
+    "facing=south,water_filled=true": {
+      "model": "noithat:block/vessel_stone_sink_filled",
+      "y": 180
+    },
+    "facing=west,water_filled=true": {
+      "model": "noithat:block/vessel_stone_sink_filled",
+      "y": 270
+    }
+  }
+}

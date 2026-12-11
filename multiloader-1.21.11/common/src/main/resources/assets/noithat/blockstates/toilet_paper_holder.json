@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/toilet_paper_holder"},
+    "facing=east": {"model": "noithat:block/toilet_paper_holder", "y": 90},
+    "facing=south": {"model": "noithat:block/toilet_paper_holder", "y": 180},
+    "facing=west": {"model": "noithat:block/toilet_paper_holder", "y": 270}
+  }
+}

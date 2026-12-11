@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="noithat"
+version="${version}"
+displayName="NeoForma"
+authors="NeoForma Studio"
+description='''Lag-free, finely detailed 202-item furniture mod (NeoForma) for Minecraft 1.16.5.'''
+
+[[dependencies.noithat]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36.2,37)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.noithat]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.16.6)"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/dark_wood",
+    "wood": "noithat:block/dark_wood",
+    "peg": "noithat:block/iron_dark"
+  },
+  "elements": [
+    {
+      "from": [2, 1, 13],
+      "to": [14, 15, 16],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    },
+    {
+      "from": [4, 12, 10],
+      "to": [6, 14, 13],
+      "faces": {
+        "north": {"texture": "#peg"},
+        "east": {"texture": "#peg"},
+        "south": {"texture": "#peg"},
+        "west": {"texture": "#peg"},
+        "up": {"texture": "#peg"},
+        "down": {"texture": "#peg"}
+      }
+    },
+    {
+      "from": [10, 12, 10],
+      "to": [12, 14, 13],
+      "faces": {
+        "north": {"texture": "#peg"},
+        "east": {"texture": "#peg"},
+        "south": {"texture": "#peg"},
+        "west": {"texture": "#peg"},
+        "up": {"texture": "#peg"},
+        "down": {"texture": "#peg"}
+      }
+    }
+  ]
+}

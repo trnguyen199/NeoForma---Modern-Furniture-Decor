@@ -1,0 +1,146 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "o": "noithat:block/oak_frame",
+    "cb": "noithat:block/cork_board",
+    "particle": "noithat:block/cork_board"
+  },
+  "elements": [
+    {
+      "from": [
+        0.5,
+        2.0,
+        14.5
+      ],
+      "to": [
+        15.5,
+        14.0,
+        16.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#o",
+          "uv": [
+            0.5,
+            2.0,
+            15.5,
+            14.0
+          ]
+        },
+        "east": {
+          "texture": "#o",
+          "uv": [
+            0.0,
+            2.0,
+            1.5,
+            14.0
+          ]
+        },
+        "south": {
+          "texture": "#o",
+          "uv": [
+            0.5,
+            2.0,
+            15.5,
+            14.0
+          ]
+        },
+        "west": {
+          "texture": "#o",
+          "uv": [
+            14.5,
+            2.0,
+            16.0,
+            14.0
+          ]
+        },
+        "up": {
+          "texture": "#o",
+          "uv": [
+            0.5,
+            14.5,
+            15.5,
+            16.0
+          ]
+        },
+        "down": {
+          "texture": "#o",
+          "uv": [
+            0.5,
+            0.0,
+            15.5,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        3.0,
+        13.9
+      ],
+      "to": [
+        14.5,
+        13.0,
+        14.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#o",
+          "uv": [
+            1.2,
+            3.0,
+            2.1,
+            13.0
+          ]
+        },
+        "south": {
+          "texture": "#o",
+          "uv": [
+            1.5,
+            3.0,
+            14.5,
+            13.0
+          ]
+        },
+        "west": {
+          "texture": "#o",
+          "uv": [
+            13.9,
+            3.0,
+            14.8,
+            13.0
+          ]
+        },
+        "up": {
+          "texture": "#o",
+          "uv": [
+            1.5,
+            13.9,
+            14.5,
+            14.8
+          ]
+        },
+        "down": {
+          "texture": "#o",
+          "uv": [
+            1.5,
+            1.2,
+            14.5,
+            2.1
+          ]
+        }
+      }
+    }
+  ]
+}

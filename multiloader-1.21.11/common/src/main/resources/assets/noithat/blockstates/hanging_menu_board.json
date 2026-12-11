@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/hanging_menu_board"
+    },
+    "facing=east": {
+      "model": "noithat:block/hanging_menu_board",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/hanging_menu_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/hanging_menu_board",
+      "y": 270
+    }
+  }
+}

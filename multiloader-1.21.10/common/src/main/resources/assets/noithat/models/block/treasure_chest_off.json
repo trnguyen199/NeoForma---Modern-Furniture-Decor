@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/treasure_gold",
+    "t": "noithat:block/treasure_gold",
+    "d": "noithat:block/dark_wood"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 2],
+      "to": [15, 11, 14],
+      "faces": {
+        "north": {"texture": "#t"},
+        "east": {"texture": "#t"},
+        "south": {"texture": "#t"},
+        "west": {"texture": "#t"},
+        "up": {"texture": "#t"},
+        "down": {"texture": "#t"}
+      }
+    }
+  ]
+}

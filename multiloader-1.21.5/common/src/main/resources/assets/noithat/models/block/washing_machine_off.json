@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/white_paint",
+    "w": "noithat:block/white_paint",
+    "o": "noithat:block/screen_off",
+    "a": "noithat:block/aquarium_glass"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1],
+      "to": [15, 16, 15],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    },
+    {
+      "from": [4, 4, 0.6],
+      "to": [12, 12, 1.2],
+      "faces": {
+        "north": {"texture": "#o"},
+        "east": {"texture": "#o"},
+        "south": {"texture": "#o"},
+        "west": {"texture": "#o"},
+        "up": {"texture": "#o"},
+        "down": {"texture": "#o"}
+      }
+    }
+  ]
+}

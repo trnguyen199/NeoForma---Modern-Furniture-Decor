@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,water_filled=false": {"model": "noithat:block/bathtub_off"},
+    "facing=east,water_filled=false": {"model": "noithat:block/bathtub_off", "y": 90},
+    "facing=south,water_filled=false": {"model": "noithat:block/bathtub_off", "y": 180},
+    "facing=west,water_filled=false": {"model": "noithat:block/bathtub_off", "y": 270},
+    "facing=north,water_filled=true": {"model": "noithat:block/bathtub_on"},
+    "facing=east,water_filled=true": {"model": "noithat:block/bathtub_on", "y": 90},
+    "facing=south,water_filled=true": {"model": "noithat:block/bathtub_on", "y": 180},
+    "facing=west,water_filled=true": {"model": "noithat:block/bathtub_on", "y": 270}
+  }
+}

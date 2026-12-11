@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/tatami_mat"
+    },
+    "facing=east": {
+      "model": "noithat:block/tatami_mat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/tatami_mat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/tatami_mat",
+      "y": 270
+    }
+  }
+}

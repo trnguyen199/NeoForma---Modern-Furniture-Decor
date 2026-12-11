@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/enchanting_astrolabe"
+    },
+    "facing=east": {
+      "model": "noithat:block/enchanting_astrolabe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/enchanting_astrolabe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/enchanting_astrolabe",
+      "y": 270
+    }
+  }
+}

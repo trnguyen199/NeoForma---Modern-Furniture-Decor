@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/drum_kit"
+    },
+    "facing=east": {
+      "model": "noithat:block/drum_kit",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/drum_kit",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/drum_kit",
+      "y": 270
+    }
+  }
+}

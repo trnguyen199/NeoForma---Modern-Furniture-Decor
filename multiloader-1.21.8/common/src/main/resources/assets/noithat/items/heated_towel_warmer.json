@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/heated_towel_warmer",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1481884
+      }
+    ]
+  }
+}

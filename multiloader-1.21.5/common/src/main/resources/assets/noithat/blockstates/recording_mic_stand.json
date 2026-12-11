@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/recording_mic_stand"
+    },
+    "facing=east": {
+      "model": "noithat:block/recording_mic_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/recording_mic_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/recording_mic_stand",
+      "y": 270
+    }
+  }
+}

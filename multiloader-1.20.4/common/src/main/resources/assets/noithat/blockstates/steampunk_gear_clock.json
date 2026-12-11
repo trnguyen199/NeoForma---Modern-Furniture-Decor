@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/steampunk_gear_clock"
+    },
+    "facing=east": {
+      "model": "noithat:block/steampunk_gear_clock",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/steampunk_gear_clock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/steampunk_gear_clock",
+      "y": 270
+    }
+  }
+}

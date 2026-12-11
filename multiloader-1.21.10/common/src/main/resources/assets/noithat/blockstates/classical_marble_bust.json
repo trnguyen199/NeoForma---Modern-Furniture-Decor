@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/classical_marble_bust"
+    },
+    "facing=east": {
+      "model": "noithat:block/classical_marble_bust",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/classical_marble_bust",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/classical_marble_bust",
+      "y": 270
+    }
+  }
+}

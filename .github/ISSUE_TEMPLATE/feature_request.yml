@@ -1,0 +1,34 @@
+name: Feature request
+description: Suggest a feature or improvement for Noi That Studio.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Describe the problem or use case your idea addresses. Please check existing issues and discussions for similar suggestions.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your feature request related to a problem?
+      description: A clear description of the situation or limitation you want to improve.
+      placeholder: "I would like to..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the feature you'd like
+      description: Explain how you imagine the feature working.
+      placeholder: "It would be helpful if..."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you have considered.
+      placeholder: "I also considered..."
+    validations:
+      required: false

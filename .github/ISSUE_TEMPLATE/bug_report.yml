@@ -1,0 +1,76 @@
+name: Bug report
+description: Report a reproducible problem with Noi That Studio.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Please check existing issues first. Include the versions and logs requested below so the problem can be investigated.
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      description: Which Minecraft version are you using?
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Noi That Studio version
+      description: The version shown in the mod file name or Mods screen.
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mod-loader
+    attributes:
+      label: Mod loader
+      description: Which loader and loader version are you using?
+      options:
+        - Fabric
+        - Forge
+        - NeoForge
+        - Other (please specify below)
+    validations:
+      required: true
+  - type: input
+    id: loader-version
+    attributes:
+      label: Loader version
+      description: For example, Fabric Loader 0.16.10.
+      placeholder: "Fabric Loader 0.16.10"
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: Include versions, especially Fabric API, and note whether the issue occurs with only required dependencies installed.
+      placeholder: |
+        - Fabric API 0.105.0+1.21.1
+        - Another Mod 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: Explain what happened and include steps to reproduce it.
+      placeholder: |
+        1. ...
+        2. ...
+        Expected behavior:
+        Actual behavior:
+    validations:
+      required: true
+  - type: input
+    id: crash-log
+    attributes:
+      label: Crash log or latest.log link
+      description: Upload the log to mclo.gs or Pastebin and paste the link here. Do not paste private information.
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: true

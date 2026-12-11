@@ -1,0 +1,484 @@
+{
+  "variants": {
+    "facing=north,color=white,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=white,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=white,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=white,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=white,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=white,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=white,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=white,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=orange,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=orange,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=orange,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=orange,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=orange,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=orange,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=orange,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=orange,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=magenta,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=magenta,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=magenta,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=magenta,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=magenta,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=magenta,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=magenta,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=magenta,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=light_blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=light_blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=light_blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=light_blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=light_blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=light_blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=light_blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=light_blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=yellow,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=yellow,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=yellow,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=yellow,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=yellow,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=yellow,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=yellow,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=yellow,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=lime,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=lime,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=lime,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=lime,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=lime,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=lime,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=lime,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=lime,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=pink,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=pink,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=pink,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=pink,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=pink,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=pink,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=pink,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=pink,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=light_gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=light_gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=light_gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=light_gray,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=light_gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=light_gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=light_gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=light_gray,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=cyan,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=cyan,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=cyan,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=cyan,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=cyan,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=cyan,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=cyan,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=cyan,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=purple,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=purple,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=purple,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=purple,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=purple,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=purple,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=purple,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=purple,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=blue,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=blue,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=brown,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=brown,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=brown,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=brown,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=brown,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=brown,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=brown,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=brown,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=green,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=green,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=green,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=green,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=green,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=green,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=green,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=green,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=red,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=red,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=red,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=red,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=red,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=red,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=red,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=red,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    },
+    "facing=north,color=black,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off"
+    },
+    "facing=east,color=black,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 90
+    },
+    "facing=south,color=black,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 180
+    },
+    "facing=west,color=black,lit=false": {
+      "model": "noithat:block/stained_glass_banker_lamp_off",
+      "y": 270
+    },
+    "facing=north,color=black,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on"
+    },
+    "facing=east,color=black,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 90
+    },
+    "facing=south,color=black,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 180
+    },
+    "facing=west,color=black,lit=true": {
+      "model": "noithat:block/stained_glass_banker_lamp_on",
+      "y": 270
+    }
+  }
+}

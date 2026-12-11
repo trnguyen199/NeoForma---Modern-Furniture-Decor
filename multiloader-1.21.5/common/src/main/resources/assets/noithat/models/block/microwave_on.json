@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/white_paint",
+    "o": "noithat:block/screen_off",
+    "g": "noithat:block/oven_glow",
+    "s": "noithat:block/white_paint"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 3],
+      "to": [14, 8, 13],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    },
+    {
+      "from": [3, 1, 2.7],
+      "to": [11, 7, 3],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#g"},
+        "east": {"texture": "#g"},
+        "south": {"texture": "#g"},
+        "west": {"texture": "#g"},
+        "up": {"texture": "#g"},
+        "down": {"texture": "#g"}
+      }
+    }
+  ]
+}

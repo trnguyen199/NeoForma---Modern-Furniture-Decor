@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/billiards_pool_table",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6192150
+      }
+    ]
+  }
+}

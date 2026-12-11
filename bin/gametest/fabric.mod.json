@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "noithat_test",
+  "version": "1.0.0",
+  "name": "Noi That Studio GameTests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.noithat.gametest.NoiThatGameTest"
+    ],
+    "client": [
+      "com.noithat.gametest.client.NoiThatVisualTest",
+      "com.noithat.gametest.client.NeoFormaHouseMapBuilder",
+      "com.noithat.gametest.client.NeoFormaVideoDemoRecorder"
+    ]
+  },
+  "depends": {
+    "noithat": "*"
+  }
+}

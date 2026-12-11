@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/hammock_lounger",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1481884
+      }
+    ]
+  }
+}

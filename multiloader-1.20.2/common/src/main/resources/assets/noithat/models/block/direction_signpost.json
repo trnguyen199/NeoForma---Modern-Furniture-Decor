@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/oak_frame",
+    "w": "noithat:block/oak_frame",
+    "b": "noithat:block/brass_metal",
+    "d": "noithat:block/dark_wood"
+  },
+  "elements": [
+    {
+      "from": [7, 0, 7],
+      "to": [9, 16, 9],
+      "faces": {
+        "north": {"texture": "#d"},
+        "east": {"texture": "#d"},
+        "south": {"texture": "#d"},
+        "west": {"texture": "#d"},
+        "up": {"texture": "#d"},
+        "down": {"texture": "#d"}
+      }
+    },
+    {
+      "from": [2, 12, 6.5],
+      "to": [14, 14.5, 8],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    },
+    {
+      "from": [3, 9, 7.5],
+      "to": [13, 11.5, 9],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    }
+  ]
+}

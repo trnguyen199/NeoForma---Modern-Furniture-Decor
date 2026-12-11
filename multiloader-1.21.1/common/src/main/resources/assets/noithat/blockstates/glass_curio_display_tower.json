@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/glass_curio_display_tower"
+    },
+    "facing=east": {
+      "model": "noithat:block/glass_curio_display_tower",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/glass_curio_display_tower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/glass_curio_display_tower",
+      "y": 270
+    }
+  }
+}

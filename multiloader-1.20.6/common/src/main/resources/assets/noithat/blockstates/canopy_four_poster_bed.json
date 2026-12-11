@@ -1,0 +1,1924 @@
+{
+  "variants": {
+    "color=white,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=white,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=white,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=white,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=white,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=white,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=white,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=white,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=white,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=white,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=white,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=white,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=white,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=white,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=white,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=white,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=white,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=white,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=white,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=white,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=white,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=white,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=white,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=white,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=white,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=white,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=white,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=white,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=white,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=white,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=white,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=white,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=orange,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=orange,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=orange,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=orange,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=orange,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=orange,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=orange,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=orange,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=orange,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=orange,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=orange,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=orange,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=orange,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=orange,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=orange,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=orange,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=orange,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=orange,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=orange,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=orange,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=orange,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=orange,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=orange,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=orange,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=orange,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=orange,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=orange,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=orange,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=orange,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=orange,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=orange,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=orange,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=magenta,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=magenta,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=magenta,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=magenta,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=magenta,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=magenta,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=magenta,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=magenta,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=magenta,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=magenta,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=magenta,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=light_blue,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=light_blue,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=light_blue,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=light_blue,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=light_blue,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=light_blue,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=light_blue,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=light_blue,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=light_blue,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=light_blue,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=light_blue,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=yellow,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=yellow,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=yellow,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=yellow,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=yellow,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=yellow,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=yellow,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=yellow,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=yellow,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=yellow,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=yellow,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=lime,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=lime,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=lime,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=lime,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=lime,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=lime,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=lime,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=lime,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=lime,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=lime,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=lime,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=lime,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=lime,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=lime,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=lime,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=lime,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=lime,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=lime,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=lime,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=lime,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=lime,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=lime,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=lime,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=lime,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=lime,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=lime,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=lime,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=lime,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=lime,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=lime,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=lime,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=lime,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=pink,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=pink,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=pink,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=pink,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=pink,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=pink,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=pink,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=pink,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=pink,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=pink,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=pink,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=pink,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=pink,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=pink,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=pink,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=pink,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=pink,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=pink,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=pink,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=pink,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=pink,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=pink,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=pink,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=pink,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=pink,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=pink,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=pink,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=pink,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=pink,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=pink,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=pink,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=pink,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=gray,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=gray,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=gray,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=gray,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=gray,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=gray,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=gray,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=gray,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=gray,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=gray,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=gray,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=gray,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=gray,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=gray,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=gray,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=gray,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=gray,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=gray,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=gray,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=gray,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=gray,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=gray,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=gray,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=gray,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=gray,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=gray,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=gray,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=gray,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=gray,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=gray,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=gray,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=gray,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=light_gray,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=light_gray,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=light_gray,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=light_gray,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=light_gray,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=light_gray,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=light_gray,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=light_gray,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=light_gray,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=light_gray,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=light_gray,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=cyan,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=cyan,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=cyan,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=cyan,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=cyan,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=cyan,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=cyan,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=cyan,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=cyan,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=cyan,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=cyan,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=purple,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=purple,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=purple,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=purple,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=purple,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=purple,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=purple,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=purple,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=purple,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=purple,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=purple,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=purple,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=purple,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=purple,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=purple,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=purple,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=purple,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=purple,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=purple,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=purple,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=purple,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=purple,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=purple,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=purple,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=purple,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=purple,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=purple,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=purple,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=purple,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=purple,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=purple,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=purple,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=blue,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=blue,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=blue,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=blue,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=blue,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=blue,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=blue,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=blue,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=blue,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=blue,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=blue,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=blue,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=blue,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=blue,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=blue,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=blue,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=blue,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=blue,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=blue,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=blue,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=blue,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=blue,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=blue,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=blue,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=blue,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=blue,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=blue,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=blue,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=blue,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=blue,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=blue,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=blue,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=brown,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=brown,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=brown,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=brown,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=brown,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=brown,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=brown,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=brown,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=brown,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=brown,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=brown,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=brown,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=brown,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=brown,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=brown,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=brown,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=brown,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=brown,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=brown,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=brown,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=brown,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=brown,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=brown,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=brown,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=brown,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=brown,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=brown,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=brown,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=brown,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=brown,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=brown,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=brown,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=green,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=green,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=green,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=green,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=green,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=green,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=green,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=green,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=green,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=green,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=green,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=green,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=green,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=green,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=green,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=green,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=green,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=green,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=green,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=green,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=green,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=green,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=green,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=green,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=green,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=green,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=green,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=green,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=green,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=green,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=green,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=green,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=red,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=red,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=red,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=red,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=red,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=red,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=red,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=red,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=red,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=red,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=red,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=red,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=red,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=red,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=red,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=red,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=red,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=red,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=red,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=red,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=red,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=red,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=red,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=red,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=red,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=red,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=red,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=red,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=red,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=red,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=red,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=red,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    },
+    "color=black,facing=north,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single"
+    },
+    "color=black,facing=east,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 90
+    },
+    "color=black,facing=south,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 180
+    },
+    "color=black,facing=west,part=foot,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_single",
+      "y": 270
+    },
+    "color=black,facing=north,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left"
+    },
+    "color=black,facing=east,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 90
+    },
+    "color=black,facing=south,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 180
+    },
+    "color=black,facing=west,part=foot,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_left",
+      "y": 270
+    },
+    "color=black,facing=north,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle"
+    },
+    "color=black,facing=east,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 90
+    },
+    "color=black,facing=south,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 180
+    },
+    "color=black,facing=west,part=foot,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_middle",
+      "y": 270
+    },
+    "color=black,facing=north,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right"
+    },
+    "color=black,facing=east,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 90
+    },
+    "color=black,facing=south,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 180
+    },
+    "color=black,facing=west,part=foot,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_foot_right",
+      "y": 270
+    },
+    "color=black,facing=north,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single"
+    },
+    "color=black,facing=east,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 90
+    },
+    "color=black,facing=south,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 180
+    },
+    "color=black,facing=west,part=head,shape=single": {
+      "model": "noithat:block/canopy_four_poster_bed_head_single",
+      "y": 270
+    },
+    "color=black,facing=north,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left"
+    },
+    "color=black,facing=east,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 90
+    },
+    "color=black,facing=south,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 180
+    },
+    "color=black,facing=west,part=head,shape=left": {
+      "model": "noithat:block/canopy_four_poster_bed_head_left",
+      "y": 270
+    },
+    "color=black,facing=north,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle"
+    },
+    "color=black,facing=east,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 90
+    },
+    "color=black,facing=south,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 180
+    },
+    "color=black,facing=west,part=head,shape=middle": {
+      "model": "noithat:block/canopy_four_poster_bed_head_middle",
+      "y": 270
+    },
+    "color=black,facing=north,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right"
+    },
+    "color=black,facing=east,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 90
+    },
+    "color=black,facing=south,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 180
+    },
+    "color=black,facing=west,part=head,shape=right": {
+      "model": "noithat:block/canopy_four_poster_bed_head_right",
+      "y": 270
+    }
+  }
+}

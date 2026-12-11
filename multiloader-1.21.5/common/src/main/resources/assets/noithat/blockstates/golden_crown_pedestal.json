@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/golden_crown_pedestal"
+    },
+    "facing=east": {
+      "model": "noithat:block/golden_crown_pedestal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/golden_crown_pedestal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/golden_crown_pedestal",
+      "y": 270
+    }
+  }
+}

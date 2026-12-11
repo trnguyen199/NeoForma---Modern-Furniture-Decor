@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,locked=false": {"model": "noithat:block/locked_showcase_unlocked"},
+    "facing=east,locked=false": {"model": "noithat:block/locked_showcase_unlocked", "y": 90},
+    "facing=south,locked=false": {"model": "noithat:block/locked_showcase_unlocked", "y": 180},
+    "facing=west,locked=false": {"model": "noithat:block/locked_showcase_unlocked", "y": 270},
+    "facing=north,locked=true": {"model": "noithat:block/locked_showcase_locked"},
+    "facing=east,locked=true": {"model": "noithat:block/locked_showcase_locked", "y": 90},
+    "facing=south,locked=true": {"model": "noithat:block/locked_showcase_locked", "y": 180},
+    "facing=west,locked=true": {"model": "noithat:block/locked_showcase_locked", "y": 270}
+  }
+}

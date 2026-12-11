@@ -1,0 +1,70 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "fabric": "noithat:block/fabric_cushion",
+    "particle": "noithat:block/fabric_cushion",
+    "wood": "noithat:block/dark_wood"
+  },
+  "elements": [
+    {
+      "from": [0, 2, 1],
+      "to": [16, 3.5, 15],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    },
+    {
+      "from": [0, 3.5, 1],
+      "to": [16, 7, 13],
+      "faces": {
+        "north": {"texture": "#fabric", "tintindex": 0},
+        "east": {"texture": "#fabric", "tintindex": 0},
+        "south": {"texture": "#fabric", "tintindex": 0},
+        "west": {"texture": "#fabric", "tintindex": 0},
+        "up": {"texture": "#fabric", "tintindex": 0},
+        "down": {"texture": "#fabric", "tintindex": 0}
+      }
+    },
+    {
+      "from": [0, 7, 12],
+      "to": [16, 15, 16],
+      "faces": {
+        "north": {"texture": "#fabric", "tintindex": 0},
+        "east": {"texture": "#fabric", "tintindex": 0},
+        "south": {"texture": "#fabric", "tintindex": 0},
+        "west": {"texture": "#fabric", "tintindex": 0},
+        "up": {"texture": "#fabric", "tintindex": 0},
+        "down": {"texture": "#fabric", "tintindex": 0}
+      }
+    },
+    {
+      "from": [0, 7, 1],
+      "to": [4, 15, 12],
+      "faces": {
+        "north": {"texture": "#fabric", "tintindex": 0},
+        "east": {"texture": "#fabric", "tintindex": 0},
+        "south": {"texture": "#fabric", "tintindex": 0},
+        "west": {"texture": "#fabric", "tintindex": 0},
+        "up": {"texture": "#fabric", "tintindex": 0},
+        "down": {"texture": "#fabric", "tintindex": 0}
+      }
+    },
+    {
+      "from": [1, 0, 2],
+      "to": [3, 2, 4],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    }
+  ]
+}

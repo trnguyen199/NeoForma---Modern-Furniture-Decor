@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/nesting_side_tables"
+    },
+    "facing=east": {
+      "model": "noithat:block/nesting_side_tables",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/nesting_side_tables",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/nesting_side_tables",
+      "y": 270
+    }
+  }
+}

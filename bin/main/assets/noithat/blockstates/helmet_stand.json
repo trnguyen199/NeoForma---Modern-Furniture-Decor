@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/helmet_stand"},
+    "facing=east": {"model": "noithat:block/helmet_stand", "y": 90},
+    "facing=south": {"model": "noithat:block/helmet_stand", "y": 180},
+    "facing=west": {"model": "noithat:block/helmet_stand", "y": 270}
+  }
+}

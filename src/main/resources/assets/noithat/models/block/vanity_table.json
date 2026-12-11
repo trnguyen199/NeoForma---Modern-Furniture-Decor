@@ -1,0 +1,71 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/oak_frame",
+    "w": "noithat:block/oak_frame",
+    "d": "noithat:block/dark_wood",
+    "m": "noithat:block/mirror_glass"
+  },
+  "elements": [
+    {
+      "from": [0, 9, 2],
+      "to": [16, 12, 15],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    },
+    {
+      "from": [1, 0, 3],
+      "to": [4, 9, 14],
+      "faces": {
+        "north": {"texture": "#d"},
+        "east": {"texture": "#d"},
+        "south": {"texture": "#d"},
+        "west": {"texture": "#d"},
+        "up": {"texture": "#d"},
+        "down": {"texture": "#d"}
+      }
+    },
+    {
+      "from": [12, 0, 3],
+      "to": [15, 9, 14],
+      "faces": {
+        "north": {"texture": "#d"},
+        "east": {"texture": "#d"},
+        "south": {"texture": "#d"},
+        "west": {"texture": "#d"},
+        "up": {"texture": "#d"},
+        "down": {"texture": "#d"}
+      }
+    },
+    {
+      "from": [3, 12, 13.5],
+      "to": [13, 22, 15],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    },
+    {
+      "from": [4, 13, 13],
+      "to": [12, 21, 13.8],
+      "faces": {
+        "north": {"texture": "#m"},
+        "east": {"texture": "#m"},
+        "south": {"texture": "#m"},
+        "west": {"texture": "#m"},
+        "up": {"texture": "#m"},
+        "down": {"texture": "#m"}
+      }
+    }
+  ]
+}

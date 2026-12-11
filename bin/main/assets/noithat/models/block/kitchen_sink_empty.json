@@ -1,0 +1,96 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "top": "noithat:block/marble_counter",
+    "wood": "noithat:block/oak_frame",
+    "particle": "noithat:block/marble_counter",
+    "faucet": "noithat:block/iron_dark",
+    "water": "noithat:block/water_basin"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 1],
+      "to": [16, 13, 16],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    },
+    {
+      "from": [0, 13, 0],
+      "to": [16, 16, 4],
+      "faces": {
+        "north": {"texture": "#top"},
+        "east": {"texture": "#top"},
+        "south": {"texture": "#top"},
+        "west": {"texture": "#top"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#top"}
+      }
+    },
+    {
+      "from": [0, 13, 12],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"texture": "#top"},
+        "east": {"texture": "#top"},
+        "south": {"texture": "#top"},
+        "west": {"texture": "#top"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#top"}
+      }
+    },
+    {
+      "from": [0, 13, 4],
+      "to": [2, 16, 12],
+      "faces": {
+        "north": {"texture": "#top"},
+        "east": {"texture": "#top"},
+        "south": {"texture": "#top"},
+        "west": {"texture": "#top"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#top"}
+      }
+    },
+    {
+      "from": [14, 13, 4],
+      "to": [16, 16, 12],
+      "faces": {
+        "north": {"texture": "#top"},
+        "east": {"texture": "#top"},
+        "south": {"texture": "#top"},
+        "west": {"texture": "#top"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#top"}
+      }
+    },
+    {
+      "from": [7, 16, 13],
+      "to": [9, 21, 15],
+      "faces": {
+        "north": {"texture": "#faucet"},
+        "east": {"texture": "#faucet"},
+        "south": {"texture": "#faucet"},
+        "west": {"texture": "#faucet"},
+        "up": {"texture": "#faucet"},
+        "down": {"texture": "#faucet"}
+      }
+    },
+    {
+      "from": [7, 20, 9],
+      "to": [9, 21.5, 13],
+      "faces": {
+        "north": {"texture": "#faucet"},
+        "east": {"texture": "#faucet"},
+        "south": {"texture": "#faucet"},
+        "west": {"texture": "#faucet"},
+        "up": {"texture": "#faucet"},
+        "down": {"texture": "#faucet"}
+      }
+    }
+  ]
+}

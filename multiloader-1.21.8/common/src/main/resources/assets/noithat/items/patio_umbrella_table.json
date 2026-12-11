@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/patio_umbrella_table",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 11417656
+      }
+    ]
+  }
+}

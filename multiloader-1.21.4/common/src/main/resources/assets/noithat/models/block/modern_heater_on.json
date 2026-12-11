@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/stainless_steel",
+    "o": "noithat:block/screen_off",
+    "s": "noithat:block/stainless_steel",
+    "e": "noithat:block/fireplace_embers"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 5],
+      "to": [14, 12, 11],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    },
+    {
+      "from": [4, 3, 4.8],
+      "to": [12, 9, 5.2],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#e"},
+        "east": {"texture": "#e"},
+        "south": {"texture": "#e"},
+        "west": {"texture": "#e"},
+        "up": {"texture": "#e"},
+        "down": {"texture": "#e"}
+      }
+    }
+  ]
+}

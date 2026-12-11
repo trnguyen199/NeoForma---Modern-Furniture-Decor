@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "w": "noithat:block/oak_frame",
+    "d": "noithat:block/dark_wood",
+    "f": "noithat:block/fabric_cushion",
+    "particle": "noithat:block/fabric_cushion",
+    "i": "noithat:block/iron_dark"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 0.8, 16],
+      "faces": {
+        "north": {"texture": "#f", "tintindex": 0},
+        "east": {"texture": "#f", "tintindex": 0},
+        "south": {"texture": "#f", "tintindex": 0},
+        "west": {"texture": "#f", "tintindex": 0},
+        "up": {"texture": "#f", "tintindex": 0},
+        "down": {"texture": "#f", "tintindex": 0}
+      }
+    }
+  ]
+}

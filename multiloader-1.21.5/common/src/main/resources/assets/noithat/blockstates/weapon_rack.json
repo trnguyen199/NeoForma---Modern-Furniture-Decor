@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,orientation=vertical": {"model": "noithat:block/weapon_rack_vertical"},
+    "facing=east,orientation=vertical": {"model": "noithat:block/weapon_rack_vertical", "y": 90},
+    "facing=south,orientation=vertical": {"model": "noithat:block/weapon_rack_vertical", "y": 180},
+    "facing=west,orientation=vertical": {"model": "noithat:block/weapon_rack_vertical", "y": 270},
+    "facing=north,orientation=horizontal": {"model": "noithat:block/weapon_rack_horizontal"},
+    "facing=east,orientation=horizontal": {"model": "noithat:block/weapon_rack_horizontal", "y": 90},
+    "facing=south,orientation=horizontal": {"model": "noithat:block/weapon_rack_horizontal", "y": 180},
+    "facing=west,orientation=horizontal": {"model": "noithat:block/weapon_rack_horizontal", "y": 270}
+  }
+}

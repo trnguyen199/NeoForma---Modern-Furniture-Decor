@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "noithat:item/paintbrush_handle",
+    "layer1": "noithat:item/paintbrush_bristles"
+  }
+}

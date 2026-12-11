@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "b": "noithat:block/brass_metal",
+    "l": "noithat:block/lamp_shade_lit",
+    "o": "noithat:block/lamp_shade",
+    "particle": "noithat:block/brass_metal",
+    "i": "noithat:block/iron_dark"
+  },
+  "elements": [
+    {
+      "from": [7.5, 11, 7.5],
+      "to": [8.5, 16, 8.5],
+      "faces": {
+        "north": {"texture": "#i"},
+        "east": {"texture": "#i"},
+        "south": {"texture": "#i"},
+        "west": {"texture": "#i"},
+        "up": {"texture": "#i"},
+        "down": {"texture": "#i"}
+      }
+    },
+    {
+      "from": [5, 3, 5],
+      "to": [11, 11, 11],
+      "faces": {
+        "north": {"texture": "#o"},
+        "east": {"texture": "#o"},
+        "south": {"texture": "#o"},
+        "west": {"texture": "#o"},
+        "up": {"texture": "#o"},
+        "down": {"texture": "#o"}
+      }
+    },
+    {
+      "from": [4.5, 10.5, 4.5],
+      "to": [11.5, 11.5, 11.5],
+      "faces": {
+        "north": {"texture": "#b"},
+        "east": {"texture": "#b"},
+        "south": {"texture": "#b"},
+        "west": {"texture": "#b"},
+        "up": {"texture": "#b"},
+        "down": {"texture": "#b"}
+      }
+    }
+  ]
+}

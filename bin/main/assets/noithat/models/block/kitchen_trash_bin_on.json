@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/stainless_steel",
+    "s": "noithat:block/stainless_steel",
+    "i": "noithat:block/iron_dark"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3],
+      "to": [13, 11, 13],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    },
+    {
+      "from": [3, 11, 11],
+      "to": [13, 16, 13],
+      "faces": {
+        "north": {"texture": "#i"},
+        "east": {"texture": "#i"},
+        "south": {"texture": "#i"},
+        "west": {"texture": "#i"},
+        "up": {"texture": "#i"},
+        "down": {"texture": "#i"}
+      }
+    }
+  ]
+}

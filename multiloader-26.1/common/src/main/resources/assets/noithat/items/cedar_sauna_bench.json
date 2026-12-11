@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/cedar_sauna_bench",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16383998
+      }
+    ]
+  }
+}

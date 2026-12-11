@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/luxury_bar_cart"
+    },
+    "facing=east": {
+      "model": "noithat:block/luxury_bar_cart",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/luxury_bar_cart",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/luxury_bar_cart",
+      "y": 270
+    }
+  }
+}

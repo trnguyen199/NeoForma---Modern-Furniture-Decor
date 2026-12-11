@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "o": "noithat:block/screen_off",
+    "g": "noithat:block/oven_glow",
+    "particle": "noithat:block/stainless_steel",
+    "s": "noithat:block/stainless_steel",
+    "i": "noithat:block/iron_dark"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 2],
+      "to": [15, 14, 15],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    },
+    {
+      "from": [2.5, 2, 1.5],
+      "to": [13.5, 10, 2],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#g"},
+        "east": {"texture": "#g"},
+        "south": {"texture": "#g"},
+        "west": {"texture": "#g"},
+        "up": {"texture": "#g"},
+        "down": {"texture": "#g"}
+      }
+    }
+  ]
+}

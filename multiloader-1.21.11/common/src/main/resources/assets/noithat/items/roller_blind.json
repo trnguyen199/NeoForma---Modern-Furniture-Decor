@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/roller_blind",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16118507
+      }
+    ]
+  }
+}

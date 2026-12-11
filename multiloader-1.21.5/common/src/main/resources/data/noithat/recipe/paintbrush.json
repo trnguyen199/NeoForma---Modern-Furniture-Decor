@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  W",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "I": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "noithat:paintbrush",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/decorative_statue"},
+    "facing=east": {"model": "noithat:block/decorative_statue", "y": 90},
+    "facing=south": {"model": "noithat:block/decorative_statue", "y": 180},
+    "facing=west": {"model": "noithat:block/decorative_statue", "y": 270}
+  }
+}

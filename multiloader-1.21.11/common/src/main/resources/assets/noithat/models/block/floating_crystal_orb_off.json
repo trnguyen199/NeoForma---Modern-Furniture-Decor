@@ -1,0 +1,368 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "w": "noithat:block/walnut_rich",
+    "g": "noithat:block/brushed_gold",
+    "neon_tube_on": "noithat:block/neon_tube_on",
+    "frosted_glass": "noithat:block/frosted_glass",
+    "particle": "noithat:block/neon_tube_on"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        0.0,
+        4.5
+      ],
+      "to": [
+        11.5,
+        2.0,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#w",
+          "uv": [
+            4.5,
+            14.0,
+            11.5,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#w",
+          "uv": [
+            4.5,
+            14.0,
+            11.5,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#w",
+          "uv": [
+            4.5,
+            14.0,
+            11.5,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#w",
+          "uv": [
+            4.5,
+            14.0,
+            11.5,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#w",
+          "uv": [
+            4.5,
+            4.5,
+            11.5,
+            11.5
+          ]
+        },
+        "down": {
+          "texture": "#w",
+          "uv": [
+            4.5,
+            4.5,
+            11.5,
+            11.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        2.0,
+        5.5
+      ],
+      "to": [
+        10.5,
+        4.5,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g",
+          "uv": [
+            5.5,
+            11.5,
+            10.5,
+            14.0
+          ]
+        },
+        "east": {
+          "texture": "#g",
+          "uv": [
+            5.5,
+            11.5,
+            10.5,
+            14.0
+          ]
+        },
+        "south": {
+          "texture": "#g",
+          "uv": [
+            5.5,
+            11.5,
+            10.5,
+            14.0
+          ]
+        },
+        "west": {
+          "texture": "#g",
+          "uv": [
+            5.5,
+            11.5,
+            10.5,
+            14.0
+          ]
+        },
+        "up": {
+          "texture": "#g",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        },
+        "down": {
+          "texture": "#g",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.8,
+        4.5,
+        7.5
+      ],
+      "to": [
+        5.8,
+        7.5,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g",
+          "uv": [
+            10.2,
+            8.5,
+            11.2,
+            11.5
+          ]
+        },
+        "east": {
+          "texture": "#g",
+          "uv": [
+            7.5,
+            8.5,
+            8.5,
+            11.5
+          ]
+        },
+        "south": {
+          "texture": "#g",
+          "uv": [
+            4.8,
+            8.5,
+            5.8,
+            11.5
+          ]
+        },
+        "west": {
+          "texture": "#g",
+          "uv": [
+            7.5,
+            8.5,
+            8.5,
+            11.5
+          ]
+        },
+        "up": {
+          "texture": "#g",
+          "uv": [
+            4.8,
+            7.5,
+            5.8,
+            8.5
+          ]
+        },
+        "down": {
+          "texture": "#g",
+          "uv": [
+            4.8,
+            7.5,
+            5.8,
+            8.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.2,
+        4.5,
+        7.5
+      ],
+      "to": [
+        11.2,
+        7.5,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g",
+          "uv": [
+            4.8,
+            8.5,
+            5.8,
+            11.5
+          ]
+        },
+        "east": {
+          "texture": "#g",
+          "uv": [
+            7.5,
+            8.5,
+            8.5,
+            11.5
+          ]
+        },
+        "south": {
+          "texture": "#g",
+          "uv": [
+            10.2,
+            8.5,
+            11.2,
+            11.5
+          ]
+        },
+        "west": {
+          "texture": "#g",
+          "uv": [
+            7.5,
+            8.5,
+            8.5,
+            11.5
+          ]
+        },
+        "up": {
+          "texture": "#g",
+          "uv": [
+            10.2,
+            7.5,
+            11.2,
+            8.5
+          ]
+        },
+        "down": {
+          "texture": "#g",
+          "uv": [
+            10.2,
+            7.5,
+            11.2,
+            8.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.0,
+        6.8,
+        5.0
+      ],
+      "to": [
+        11.0,
+        12.8,
+        11.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frosted_glass",
+          "uv": [
+            5.0,
+            3.2,
+            11.0,
+            9.2
+          ],
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#frosted_glass",
+          "uv": [
+            5.0,
+            3.2,
+            11.0,
+            9.2
+          ],
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#frosted_glass",
+          "uv": [
+            5.0,
+            3.2,
+            11.0,
+            9.2
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#frosted_glass",
+          "uv": [
+            5.0,
+            3.2,
+            11.0,
+            9.2
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#frosted_glass",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ],
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#frosted_glass",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ],
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          9.8,
+          8
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "light_emission": 4
+    }
+  ]
+}

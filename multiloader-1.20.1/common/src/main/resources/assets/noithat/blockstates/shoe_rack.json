@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/shoe_rack"},
+    "facing=east": {"model": "noithat:block/shoe_rack", "y": 90},
+    "facing=south": {"model": "noithat:block/shoe_rack", "y": 180},
+    "facing=west": {"model": "noithat:block/shoe_rack", "y": 270}
+  }
+}

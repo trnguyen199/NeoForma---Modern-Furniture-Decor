@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/stained_glass_banker_lamp",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6192150
+      }
+    ]
+  }
+}

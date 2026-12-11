@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/gaming_chair",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 1481884
+      }
+    ]
+  }
+}

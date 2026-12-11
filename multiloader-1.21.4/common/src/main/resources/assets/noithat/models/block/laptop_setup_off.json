@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "i": "noithat:block/iron_dark",
+    "n": "noithat:block/screen_on",
+    "o": "noithat:block/screen_off",
+    "particle": "noithat:block/stainless_steel",
+    "s": "noithat:block/stainless_steel",
+    "g": "noithat:block/glass_showcase"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3],
+      "to": [13, 1, 12],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    },
+    {
+      "from": [3, 1, 11],
+      "to": [13, 8, 12],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    },
+    {
+      "from": [3.5, 1.5, 10.6],
+      "to": [12.5, 7.5, 11],
+      "faces": {
+        "north": {"texture": "#o"},
+        "east": {"texture": "#o"},
+        "south": {"texture": "#o"},
+        "west": {"texture": "#o"},
+        "up": {"texture": "#o"},
+        "down": {"texture": "#o"}
+      }
+    }
+  ]
+}

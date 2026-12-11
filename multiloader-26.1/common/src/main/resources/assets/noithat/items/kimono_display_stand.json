@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/kimono_display_stand",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15961002
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/porcelain",
+    "w": "noithat:block/water_basin",
+    "p": "noithat:block/porcelain",
+    "s": "noithat:block/stainless_steel"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 2, 16],
+      "faces": {
+        "north": {"texture": "#p"},
+        "east": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "west": {"texture": "#p"},
+        "up": {"texture": "#p"},
+        "down": {"texture": "#p"}
+      }
+    },
+    {
+      "from": [0, 2, 0],
+      "to": [2, 10, 16],
+      "faces": {
+        "north": {"texture": "#p"},
+        "east": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "west": {"texture": "#p"},
+        "up": {"texture": "#p"},
+        "down": {"texture": "#p"}
+      }
+    },
+    {
+      "from": [14, 2, 0],
+      "to": [16, 10, 16],
+      "faces": {
+        "north": {"texture": "#p"},
+        "east": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "west": {"texture": "#p"},
+        "up": {"texture": "#p"},
+        "down": {"texture": "#p"}
+      }
+    },
+    {
+      "from": [2, 2, 0],
+      "to": [14, 10, 2],
+      "faces": {
+        "north": {"texture": "#p"},
+        "east": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "west": {"texture": "#p"},
+        "up": {"texture": "#p"},
+        "down": {"texture": "#p"}
+      }
+    },
+    {
+      "from": [2, 2, 14],
+      "to": [14, 10, 16],
+      "faces": {
+        "north": {"texture": "#p"},
+        "east": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "west": {"texture": "#p"},
+        "up": {"texture": "#p"},
+        "down": {"texture": "#p"}
+      }
+    },
+    {
+      "from": [7, 10, 14],
+      "to": [9, 13, 16],
+      "faces": {
+        "north": {"texture": "#s"},
+        "east": {"texture": "#s"},
+        "south": {"texture": "#s"},
+        "west": {"texture": "#s"},
+        "up": {"texture": "#s"},
+        "down": {"texture": "#s"}
+      }
+    }
+  ]
+}

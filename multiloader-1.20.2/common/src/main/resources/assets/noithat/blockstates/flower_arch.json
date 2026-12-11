@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/flower_arch"},
+    "facing=east": {"model": "noithat:block/flower_arch", "y": 90},
+    "facing=south": {"model": "noithat:block/flower_arch", "y": 180},
+    "facing=west": {"model": "noithat:block/flower_arch", "y": 270}
+  }
+}

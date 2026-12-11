@@ -1,0 +1,83 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "wood": "noithat:block/oak_frame",
+    "leg": "noithat:block/dark_wood",
+    "particle": "noithat:block/workbench_top",
+    "top": "noithat:block/workbench_top"
+  },
+  "elements": [
+    {
+      "from": [0, 12, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"texture": "#top"},
+        "east": {"texture": "#top"},
+        "south": {"texture": "#top"},
+        "west": {"texture": "#top"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#top"}
+      }
+    },
+    {
+      "from": [1, 0, 1],
+      "to": [4, 12, 4],
+      "faces": {
+        "north": {"texture": "#leg"},
+        "east": {"texture": "#leg"},
+        "south": {"texture": "#leg"},
+        "west": {"texture": "#leg"},
+        "up": {"texture": "#leg"},
+        "down": {"texture": "#leg"}
+      }
+    },
+    {
+      "from": [12, 0, 1],
+      "to": [15, 12, 4],
+      "faces": {
+        "north": {"texture": "#leg"},
+        "east": {"texture": "#leg"},
+        "south": {"texture": "#leg"},
+        "west": {"texture": "#leg"},
+        "up": {"texture": "#leg"},
+        "down": {"texture": "#leg"}
+      }
+    },
+    {
+      "from": [1, 0, 12],
+      "to": [4, 12, 15],
+      "faces": {
+        "north": {"texture": "#leg"},
+        "east": {"texture": "#leg"},
+        "south": {"texture": "#leg"},
+        "west": {"texture": "#leg"},
+        "up": {"texture": "#leg"},
+        "down": {"texture": "#leg"}
+      }
+    },
+    {
+      "from": [12, 0, 12],
+      "to": [15, 12, 15],
+      "faces": {
+        "north": {"texture": "#leg"},
+        "east": {"texture": "#leg"},
+        "south": {"texture": "#leg"},
+        "west": {"texture": "#leg"},
+        "up": {"texture": "#leg"},
+        "down": {"texture": "#leg"}
+      }
+    },
+    {
+      "from": [2, 4, 2],
+      "to": [14, 5, 14],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    }
+  ]
+}

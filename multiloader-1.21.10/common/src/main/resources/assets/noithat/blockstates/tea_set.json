@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/tea_set"},
+    "facing=east": {"model": "noithat:block/tea_set", "y": 90},
+    "facing=south": {"model": "noithat:block/tea_set", "y": 180},
+    "facing=west": {"model": "noithat:block/tea_set", "y": 270}
+  }
+}

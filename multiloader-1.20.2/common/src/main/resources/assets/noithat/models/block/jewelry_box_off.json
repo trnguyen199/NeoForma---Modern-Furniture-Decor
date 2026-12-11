@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "v": "noithat:block/velvet_crimson",
+    "w": "noithat:block/dark_wood",
+    "particle": "noithat:block/dark_wood",
+    "b": "noithat:block/brass_metal"
+  },
+  "elements": [
+    {
+      "from": [4, 0, 5],
+      "to": [12, 5, 11],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    },
+    {
+      "from": [7, 2.5, 4.5],
+      "to": [9, 4, 5],
+      "faces": {
+        "north": {"texture": "#b"},
+        "east": {"texture": "#b"},
+        "south": {"texture": "#b"},
+        "west": {"texture": "#b"},
+        "up": {"texture": "#b"},
+        "down": {"texture": "#b"}
+      }
+    }
+  ]
+}

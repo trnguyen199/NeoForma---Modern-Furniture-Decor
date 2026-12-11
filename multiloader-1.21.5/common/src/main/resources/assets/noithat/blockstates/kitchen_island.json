@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/kitchen_island"},
+    "facing=east": {"model": "noithat:block/kitchen_island", "y": 90},
+    "facing=south": {"model": "noithat:block/kitchen_island", "y": 180},
+    "facing=west": {"model": "noithat:block/kitchen_island", "y": 270}
+  }
+}

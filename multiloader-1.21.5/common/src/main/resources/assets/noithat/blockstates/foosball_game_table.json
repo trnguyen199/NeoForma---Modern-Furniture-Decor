@@ -1,0 +1,484 @@
+{
+  "variants": {
+    "color=white,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=white,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=white,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=white,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=white,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=white,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=white,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=white,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=orange,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=orange,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=orange,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=orange,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=orange,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=orange,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=orange,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=orange,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=magenta,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=magenta,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=magenta,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=magenta,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=magenta,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=magenta,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=magenta,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=magenta,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=light_blue,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=light_blue,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=light_blue,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=light_blue,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=light_blue,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=light_blue,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=light_blue,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=light_blue,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=yellow,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=yellow,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=yellow,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=yellow,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=yellow,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=yellow,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=yellow,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=yellow,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=lime,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=lime,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=lime,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=lime,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=lime,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=lime,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=lime,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=lime,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=pink,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=pink,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=pink,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=pink,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=pink,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=pink,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=pink,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=pink,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=gray,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=gray,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=gray,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=gray,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=gray,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=gray,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=gray,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=gray,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=light_gray,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=light_gray,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=light_gray,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=light_gray,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=light_gray,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=light_gray,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=light_gray,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=light_gray,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=cyan,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=cyan,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=cyan,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=cyan,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=cyan,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=cyan,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=cyan,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=cyan,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=purple,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=purple,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=purple,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=purple,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=purple,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=purple,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=purple,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=purple,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=blue,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=blue,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=blue,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=blue,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=blue,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=blue,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=blue,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=blue,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=brown,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=brown,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=brown,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=brown,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=brown,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=brown,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=brown,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=brown,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=green,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=green,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=green,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=green,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=green,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=green,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=green,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=green,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=red,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=red,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=red,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=red,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=red,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=red,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=red,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=red,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    },
+    "color=black,facing=north,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left"
+    },
+    "color=black,facing=east,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 90
+    },
+    "color=black,facing=south,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 180
+    },
+    "color=black,facing=west,side_part=left": {
+      "model": "noithat:block/foosball_game_table_left",
+      "y": 270
+    },
+    "color=black,facing=north,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right"
+    },
+    "color=black,facing=east,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 90
+    },
+    "color=black,facing=south,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 180
+    },
+    "color=black,facing=west,side_part=right": {
+      "model": "noithat:block/foosball_game_table_right",
+      "y": 270
+    }
+  }
+}

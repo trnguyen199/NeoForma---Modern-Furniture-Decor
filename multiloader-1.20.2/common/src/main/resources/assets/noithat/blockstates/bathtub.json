@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,side_part=left,water_filled=false": {
+      "model": "noithat:block/bathtub_left_empty"
+    },
+    "facing=east,side_part=left,water_filled=false": {
+      "model": "noithat:block/bathtub_left_empty",
+      "y": 90
+    },
+    "facing=south,side_part=left,water_filled=false": {
+      "model": "noithat:block/bathtub_left_empty",
+      "y": 180
+    },
+    "facing=west,side_part=left,water_filled=false": {
+      "model": "noithat:block/bathtub_left_empty",
+      "y": 270
+    },
+    "facing=north,side_part=left,water_filled=true": {
+      "model": "noithat:block/bathtub_left_filled"
+    },
+    "facing=east,side_part=left,water_filled=true": {
+      "model": "noithat:block/bathtub_left_filled",
+      "y": 90
+    },
+    "facing=south,side_part=left,water_filled=true": {
+      "model": "noithat:block/bathtub_left_filled",
+      "y": 180
+    },
+    "facing=west,side_part=left,water_filled=true": {
+      "model": "noithat:block/bathtub_left_filled",
+      "y": 270
+    },
+    "facing=north,side_part=right,water_filled=false": {
+      "model": "noithat:block/bathtub_right_empty"
+    },
+    "facing=east,side_part=right,water_filled=false": {
+      "model": "noithat:block/bathtub_right_empty",
+      "y": 90
+    },
+    "facing=south,side_part=right,water_filled=false": {
+      "model": "noithat:block/bathtub_right_empty",
+      "y": 180
+    },
+    "facing=west,side_part=right,water_filled=false": {
+      "model": "noithat:block/bathtub_right_empty",
+      "y": 270
+    },
+    "facing=north,side_part=right,water_filled=true": {
+      "model": "noithat:block/bathtub_right_filled"
+    },
+    "facing=east,side_part=right,water_filled=true": {
+      "model": "noithat:block/bathtub_right_filled",
+      "y": 90
+    },
+    "facing=south,side_part=right,water_filled=true": {
+      "model": "noithat:block/bathtub_right_filled",
+      "y": 180
+    },
+    "facing=west,side_part=right,water_filled=true": {
+      "model": "noithat:block/bathtub_right_filled",
+      "y": 270
+    }
+  }
+}

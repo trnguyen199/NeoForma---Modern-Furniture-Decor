@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/grand_piano"},
+    "facing=east": {"model": "noithat:block/grand_piano", "y": 90},
+    "facing=south": {"model": "noithat:block/grand_piano", "y": 180},
+    "facing=west": {"model": "noithat:block/grand_piano", "y": 270}
+  }
+}

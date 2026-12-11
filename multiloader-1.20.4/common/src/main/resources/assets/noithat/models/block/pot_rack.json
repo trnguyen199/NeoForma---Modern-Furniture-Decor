@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/iron_dark",
+    "i": "noithat:block/iron_dark",
+    "c": "noithat:block/copper_metal"
+  },
+  "elements": [
+    {
+      "from": [1, 14, 7],
+      "to": [15, 15.5, 9],
+      "faces": {
+        "north": {"texture": "#i"},
+        "east": {"texture": "#i"},
+        "south": {"texture": "#i"},
+        "west": {"texture": "#i"},
+        "up": {"texture": "#i"},
+        "down": {"texture": "#i"}
+      }
+    },
+    {
+      "from": [3, 9, 7],
+      "to": [6, 13, 9],
+      "faces": {
+        "north": {"texture": "#c"},
+        "east": {"texture": "#c"},
+        "south": {"texture": "#c"},
+        "west": {"texture": "#c"},
+        "up": {"texture": "#c"},
+        "down": {"texture": "#c"}
+      }
+    },
+    {
+      "from": [10, 9, 7],
+      "to": [13, 13, 9],
+      "faces": {
+        "north": {"texture": "#c"},
+        "east": {"texture": "#c"},
+        "south": {"texture": "#c"},
+        "west": {"texture": "#c"},
+        "up": {"texture": "#c"},
+        "down": {"texture": "#c"}
+      }
+    }
+  ]
+}

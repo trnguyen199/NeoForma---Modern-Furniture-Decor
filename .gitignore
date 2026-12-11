@@ -1,0 +1,16 @@
+# Gradle
+**/.gradle/
+**/build/
+
+# Minecraft development runs
+**/run/
+**/runs/
+
+# IDEs and editors
+**/.idea/
+*.iml
+**/.vscode/
+**/out/
+
+# Logs
+*.log

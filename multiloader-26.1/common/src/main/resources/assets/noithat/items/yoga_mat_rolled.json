@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/yoga_mat_rolled",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 8991416
+      }
+    ]
+  }
+}

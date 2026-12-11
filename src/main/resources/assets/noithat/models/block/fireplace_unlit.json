@@ -1,0 +1,84 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "wood": "noithat:block/dark_wood",
+    "embers": "noithat:block/fireplace_embers",
+    "brick": "noithat:block/hearth_brick",
+    "particle": "noithat:block/hearth_brick",
+    "logs": "noithat:block/fireplace_logs"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 2],
+      "to": [16, 2, 16],
+      "faces": {
+        "north": {"texture": "#brick"},
+        "east": {"texture": "#brick"},
+        "south": {"texture": "#brick"},
+        "west": {"texture": "#brick"},
+        "up": {"texture": "#brick"},
+        "down": {"texture": "#brick"}
+      }
+    },
+    {
+      "from": [0, 2, 3],
+      "to": [4, 13, 16],
+      "faces": {
+        "north": {"texture": "#brick"},
+        "east": {"texture": "#brick"},
+        "south": {"texture": "#brick"},
+        "west": {"texture": "#brick"},
+        "up": {"texture": "#brick"},
+        "down": {"texture": "#brick"}
+      }
+    },
+    {
+      "from": [12, 2, 3],
+      "to": [16, 13, 16],
+      "faces": {
+        "north": {"texture": "#brick"},
+        "east": {"texture": "#brick"},
+        "south": {"texture": "#brick"},
+        "west": {"texture": "#brick"},
+        "up": {"texture": "#brick"},
+        "down": {"texture": "#brick"}
+      }
+    },
+    {
+      "from": [4, 2, 12],
+      "to": [12, 13, 16],
+      "faces": {
+        "north": {"texture": "#brick"},
+        "east": {"texture": "#brick"},
+        "south": {"texture": "#brick"},
+        "west": {"texture": "#brick"},
+        "up": {"texture": "#brick"},
+        "down": {"texture": "#brick"}
+      }
+    },
+    {
+      "from": [0, 13, 1],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    },
+    {
+      "from": [4.5, 2, 5],
+      "to": [11.5, 4.5, 10],
+      "faces": {
+        "north": {"texture": "#logs"},
+        "east": {"texture": "#logs"},
+        "south": {"texture": "#logs"},
+        "west": {"texture": "#logs"},
+        "up": {"texture": "#logs"},
+        "down": {"texture": "#logs"}
+      }
+    }
+  ]
+}

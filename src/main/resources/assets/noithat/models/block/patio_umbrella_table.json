@@ -1,0 +1,59 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "f": "noithat:block/fabric_cushion",
+    "w": "noithat:block/oak_frame",
+    "particle": "noithat:block/fabric_cushion",
+    "d": "noithat:block/dark_wood"
+  },
+  "elements": [
+    {
+      "from": [1, 11, 1],
+      "to": [15, 13, 15],
+      "faces": {
+        "north": {"texture": "#w"},
+        "east": {"texture": "#w"},
+        "south": {"texture": "#w"},
+        "west": {"texture": "#w"},
+        "up": {"texture": "#w"},
+        "down": {"texture": "#w"}
+      }
+    },
+    {
+      "from": [7, 0, 7],
+      "to": [9, 25, 9],
+      "faces": {
+        "north": {"texture": "#d"},
+        "east": {"texture": "#d"},
+        "south": {"texture": "#d"},
+        "west": {"texture": "#d"},
+        "up": {"texture": "#d"},
+        "down": {"texture": "#d"}
+      }
+    },
+    {
+      "from": [0, 22, 0],
+      "to": [16, 24, 16],
+      "faces": {
+        "north": {"texture": "#f", "tintindex": 0},
+        "east": {"texture": "#f", "tintindex": 0},
+        "south": {"texture": "#f", "tintindex": 0},
+        "west": {"texture": "#f", "tintindex": 0},
+        "up": {"texture": "#f", "tintindex": 0},
+        "down": {"texture": "#f", "tintindex": 0}
+      }
+    },
+    {
+      "from": [2, 24, 2],
+      "to": [14, 25.5, 14],
+      "faces": {
+        "north": {"texture": "#f", "tintindex": 0},
+        "east": {"texture": "#f", "tintindex": 0},
+        "south": {"texture": "#f", "tintindex": 0},
+        "west": {"texture": "#f", "tintindex": 0},
+        "up": {"texture": "#f", "tintindex": 0},
+        "down": {"texture": "#f", "tintindex": 0}
+      }
+    }
+  ]
+}

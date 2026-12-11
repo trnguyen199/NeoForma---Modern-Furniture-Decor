@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/stand_mixer",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 3847130
+      }
+    ]
+  }
+}

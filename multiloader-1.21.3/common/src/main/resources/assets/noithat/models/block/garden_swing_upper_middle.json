@@ -1,0 +1,79 @@
+{
+  "textures": {
+    "particle": "noithat:block/walnut_rich",
+    "w": "noithat:block/walnut_rich",
+    "d": "noithat:block/dark_wood",
+    "c": "noithat:block/chain_rope",
+    "f": "noithat:block/fabric_cushion"
+  },
+  "elements": [
+    {
+      "from": [
+        0.0,
+        14.8,
+        6.2
+      ],
+      "to": [
+        16.0,
+        17.8,
+        9.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            3.0
+          ],
+          "texture": "#w"
+        },
+        "east": {
+          "uv": [
+            6.2,
+            0.0,
+            9.8,
+            3.0
+          ],
+          "texture": "#w"
+        },
+        "south": {
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            3.0
+          ],
+          "texture": "#w"
+        },
+        "west": {
+          "uv": [
+            6.2,
+            0.0,
+            9.8,
+            3.0
+          ],
+          "texture": "#w"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            6.2,
+            16.0,
+            9.8
+          ],
+          "texture": "#w"
+        },
+        "down": {
+          "uv": [
+            0.0,
+            6.2,
+            16.0,
+            9.8
+          ],
+          "texture": "#w"
+        }
+      }
+    }
+  ]
+}

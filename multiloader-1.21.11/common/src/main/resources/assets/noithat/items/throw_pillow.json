@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/throw_pillow",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 14650022
+      }
+    ]
+  }
+}

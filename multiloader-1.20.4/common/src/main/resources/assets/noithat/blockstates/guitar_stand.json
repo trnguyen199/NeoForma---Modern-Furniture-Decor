@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/guitar_stand"},
+    "facing=east": {"model": "noithat:block/guitar_stand", "y": 90},
+    "facing=south": {"model": "noithat:block/guitar_stand", "y": 180},
+    "facing=west": {"model": "noithat:block/guitar_stand", "y": 270}
+  }
+}

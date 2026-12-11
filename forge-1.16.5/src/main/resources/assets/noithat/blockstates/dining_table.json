@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north,shape=right": {"model": "noithat:block/dining_table_right"},
+    "facing=east,shape=right": {"model": "noithat:block/dining_table_right", "y": 90},
+    "facing=south,shape=right": {"model": "noithat:block/dining_table_right", "y": 180},
+    "facing=west,shape=right": {"model": "noithat:block/dining_table_right", "y": 270},
+    "facing=north,shape=middle": {"model": "noithat:block/dining_table_middle"},
+    "facing=east,shape=middle": {"model": "noithat:block/dining_table_middle", "y": 90},
+    "facing=south,shape=middle": {"model": "noithat:block/dining_table_middle", "y": 180},
+    "facing=west,shape=middle": {"model": "noithat:block/dining_table_middle", "y": 270},
+    "facing=north,shape=left": {"model": "noithat:block/dining_table_left"},
+    "facing=east,shape=left": {"model": "noithat:block/dining_table_left", "y": 90},
+    "facing=south,shape=left": {"model": "noithat:block/dining_table_left", "y": 180},
+    "facing=west,shape=left": {"model": "noithat:block/dining_table_left", "y": 270},
+    "facing=north,shape=single": {"model": "noithat:block/dining_table_single"},
+    "facing=east,shape=single": {"model": "noithat:block/dining_table_single", "y": 90},
+    "facing=south,shape=single": {"model": "noithat:block/dining_table_single", "y": 180},
+    "facing=west,shape=single": {"model": "noithat:block/dining_table_single", "y": 270}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/floating_crystal_orb",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13061821
+      }
+    ]
+  }
+}

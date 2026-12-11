@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/tiered_herb_planter"
+    },
+    "facing=east": {
+      "model": "noithat:block/tiered_herb_planter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/tiered_herb_planter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/tiered_herb_planter",
+      "y": 270
+    }
+  }
+}

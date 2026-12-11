@@ -1,0 +1,149 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "mi": "noithat:block/mirror_glass",
+    "neon_tube_on": "noithat:block/neon_tube_on",
+    "neon_tube_off": "noithat:block/neon_tube_off",
+    "particle": "noithat:block/mirror_glass"
+  },
+  "elements": [
+    {
+      "from": [
+        2.0,
+        2.0,
+        14.5
+      ],
+      "to": [
+        14.0,
+        14.0,
+        15.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#neon_tube_on",
+          "uv": [
+            2.0,
+            2.0,
+            14.0,
+            14.0
+          ]
+        },
+        "east": {
+          "texture": "#neon_tube_on",
+          "uv": [
+            0.4,
+            2.0,
+            1.5,
+            14.0
+          ]
+        },
+        "south": {
+          "texture": "#neon_tube_on",
+          "uv": [
+            2.0,
+            2.0,
+            14.0,
+            14.0
+          ]
+        },
+        "west": {
+          "texture": "#neon_tube_on",
+          "uv": [
+            14.5,
+            2.0,
+            15.6,
+            14.0
+          ]
+        },
+        "up": {
+          "texture": "#neon_tube_on",
+          "uv": [
+            2.0,
+            14.5,
+            14.0,
+            15.6
+          ]
+        },
+        "down": {
+          "texture": "#neon_tube_on",
+          "uv": [
+            2.0,
+            0.4,
+            14.0,
+            1.5
+          ]
+        }
+      },
+      "shade": false,
+      "light_emission": 15
+    },
+    {
+      "from": [
+        2.8,
+        2.8,
+        13.8
+      ],
+      "to": [
+        13.2,
+        13.2,
+        14.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mi",
+          "uv": [
+            2.8,
+            2.8,
+            13.2,
+            13.2
+          ]
+        },
+        "east": {
+          "texture": "#mi",
+          "uv": [
+            1.2,
+            2.8,
+            2.2,
+            13.2
+          ]
+        },
+        "south": {
+          "texture": "#mi",
+          "uv": [
+            2.8,
+            2.8,
+            13.2,
+            13.2
+          ]
+        },
+        "west": {
+          "texture": "#mi",
+          "uv": [
+            13.8,
+            2.8,
+            14.8,
+            13.2
+          ]
+        },
+        "up": {
+          "texture": "#mi",
+          "uv": [
+            2.8,
+            13.8,
+            13.2,
+            14.8
+          ]
+        },
+        "down": {
+          "texture": "#mi",
+          "uv": [
+            2.8,
+            1.2,
+            13.2,
+            2.2
+          ]
+        }
+      }
+    }
+  ]
+}

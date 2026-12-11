@@ -1,0 +1,58 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/stone_pedestal",
+    "stone": "noithat:block/stone_pedestal",
+    "velvet": "noithat:block/velvet_crimson"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2],
+      "to": [14, 2, 14],
+      "faces": {
+        "north": {"texture": "#stone"},
+        "east": {"texture": "#stone"},
+        "south": {"texture": "#stone"},
+        "west": {"texture": "#stone"},
+        "up": {"texture": "#stone"},
+        "down": {"texture": "#stone"}
+      }
+    },
+    {
+      "from": [4, 2, 4],
+      "to": [12, 9, 12],
+      "faces": {
+        "north": {"texture": "#stone"},
+        "east": {"texture": "#stone"},
+        "south": {"texture": "#stone"},
+        "west": {"texture": "#stone"},
+        "up": {"texture": "#stone"},
+        "down": {"texture": "#stone"}
+      }
+    },
+    {
+      "from": [2, 9, 2],
+      "to": [14, 11, 14],
+      "faces": {
+        "north": {"texture": "#stone"},
+        "east": {"texture": "#stone"},
+        "south": {"texture": "#stone"},
+        "west": {"texture": "#stone"},
+        "up": {"texture": "#stone"},
+        "down": {"texture": "#stone"}
+      }
+    },
+    {
+      "from": [3, 11, 3],
+      "to": [13, 12, 13],
+      "faces": {
+        "north": {"texture": "#velvet"},
+        "east": {"texture": "#velvet"},
+        "south": {"texture": "#velvet"},
+        "west": {"texture": "#velvet"},
+        "up": {"texture": "#velvet"},
+        "down": {"texture": "#velvet"}
+      }
+    }
+  ]
+}

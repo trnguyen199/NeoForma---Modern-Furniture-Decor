@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "noithat",
+  "version": "${version}",
+  "name": "Noi That Studio",
+  "description": "Lag-free, finely detailed furniture mod for Fabric 1.21.1 covering Living & Bedroom (1.0), Armory & Treasury (1.1), and Kitchen & Garden (1.2). Uses static BlockState models for decor/seats, zero-collision auto-discard SeatEntity, distance-culled ItemRenderer BERs, and auto-rotated Blockbench VoxelShapes.",
+  "authors": [
+    "NoiThat Studio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/noithat/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.noithat.NoiThatMod"
+    ],
+    "client": [
+      "com.noithat.NoiThatClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

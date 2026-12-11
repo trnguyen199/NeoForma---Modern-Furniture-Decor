@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/corner_shelf"},
+    "facing=east": {"model": "noithat:block/corner_shelf", "y": 90},
+    "facing=south": {"model": "noithat:block/corner_shelf", "y": 180},
+    "facing=west": {"model": "noithat:block/corner_shelf", "y": 270}
+  }
+}

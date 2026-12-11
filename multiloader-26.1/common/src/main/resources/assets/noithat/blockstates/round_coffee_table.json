@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/round_coffee_table"},
+    "facing=east": {"model": "noithat:block/round_coffee_table", "y": 90},
+    "facing=south": {"model": "noithat:block/round_coffee_table", "y": 180},
+    "facing=west": {"model": "noithat:block/round_coffee_table", "y": 270}
+  }
+}

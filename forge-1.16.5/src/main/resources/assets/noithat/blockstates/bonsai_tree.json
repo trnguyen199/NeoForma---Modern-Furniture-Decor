@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/bonsai_tree"},
+    "facing=east": {"model": "noithat:block/bonsai_tree", "y": 90},
+    "facing=south": {"model": "noithat:block/bonsai_tree", "y": 180},
+    "facing=west": {"model": "noithat:block/bonsai_tree", "y": 270}
+  }
+}

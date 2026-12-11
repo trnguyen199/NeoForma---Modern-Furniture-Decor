@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noithat:block/globe_bar_stand"
+    },
+    "facing=east": {
+      "model": "noithat:block/globe_bar_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "noithat:block/globe_bar_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noithat:block/globe_bar_stand",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/birdhouse"},
+    "facing=east": {"model": "noithat:block/birdhouse", "y": 90},
+    "facing=south": {"model": "noithat:block/birdhouse", "y": 180},
+    "facing=west": {"model": "noithat:block/birdhouse", "y": 270}
+  }
+}

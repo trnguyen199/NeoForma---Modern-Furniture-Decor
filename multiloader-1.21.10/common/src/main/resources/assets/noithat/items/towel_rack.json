@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/towel_rack",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 6990294
+      }
+    ]
+  }
+}

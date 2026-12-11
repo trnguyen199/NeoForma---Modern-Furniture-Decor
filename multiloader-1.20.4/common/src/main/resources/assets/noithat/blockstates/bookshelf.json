@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "facing=north,books=0": {"model": "noithat:block/bookshelf_0"},
+    "facing=east,books=0": {"model": "noithat:block/bookshelf_0", "y": 90},
+    "facing=south,books=0": {"model": "noithat:block/bookshelf_0", "y": 180},
+    "facing=west,books=0": {"model": "noithat:block/bookshelf_0", "y": 270},
+    "facing=north,books=1": {"model": "noithat:block/bookshelf_1"},
+    "facing=east,books=1": {"model": "noithat:block/bookshelf_1", "y": 90},
+    "facing=south,books=1": {"model": "noithat:block/bookshelf_1", "y": 180},
+    "facing=west,books=1": {"model": "noithat:block/bookshelf_1", "y": 270},
+    "facing=north,books=2": {"model": "noithat:block/bookshelf_2"},
+    "facing=east,books=2": {"model": "noithat:block/bookshelf_2", "y": 90},
+    "facing=south,books=2": {"model": "noithat:block/bookshelf_2", "y": 180},
+    "facing=west,books=2": {"model": "noithat:block/bookshelf_2", "y": 270},
+    "facing=north,books=3": {"model": "noithat:block/bookshelf_3"},
+    "facing=east,books=3": {"model": "noithat:block/bookshelf_3", "y": 90},
+    "facing=south,books=3": {"model": "noithat:block/bookshelf_3", "y": 180},
+    "facing=west,books=3": {"model": "noithat:block/bookshelf_3", "y": 270},
+    "facing=north,books=4": {"model": "noithat:block/bookshelf_4"},
+    "facing=east,books=4": {"model": "noithat:block/bookshelf_4", "y": 90},
+    "facing=south,books=4": {"model": "noithat:block/bookshelf_4", "y": 180},
+    "facing=west,books=4": {"model": "noithat:block/bookshelf_4", "y": 270}
+  }
+}

@@ -1,0 +1,964 @@
+{
+  "variants": {
+    "color=white,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=white,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=white,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=white,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=white,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=white,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=white,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=white,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=white,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=white,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=white,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=white,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=white,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=white,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=white,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=white,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=orange,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=orange,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=orange,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=orange,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=orange,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=orange,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=orange,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=orange,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=orange,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=orange,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=orange,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=orange,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=orange,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=orange,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=orange,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=orange,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=magenta,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=magenta,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=magenta,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=magenta,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=magenta,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=magenta,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=magenta,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=magenta,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=magenta,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=magenta,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=magenta,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=magenta,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=magenta,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=magenta,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=magenta,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=magenta,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=light_blue,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=light_blue,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=light_blue,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=light_blue,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=light_blue,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=light_blue,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=light_blue,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=light_blue,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=light_blue,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=light_blue,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=light_blue,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=light_blue,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=light_blue,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=light_blue,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=light_blue,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=light_blue,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=yellow,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=yellow,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=yellow,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=yellow,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=yellow,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=yellow,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=yellow,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=yellow,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=yellow,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=yellow,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=yellow,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=yellow,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=yellow,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=yellow,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=yellow,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=yellow,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=lime,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=lime,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=lime,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=lime,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=lime,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=lime,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=lime,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=lime,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=lime,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=lime,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=lime,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=lime,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=lime,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=lime,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=lime,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=lime,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=pink,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=pink,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=pink,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=pink,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=pink,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=pink,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=pink,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=pink,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=pink,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=pink,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=pink,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=pink,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=pink,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=pink,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=pink,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=pink,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=gray,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=gray,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=gray,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=gray,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=gray,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=gray,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=gray,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=gray,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=gray,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=gray,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=gray,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=gray,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=gray,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=gray,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=gray,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=gray,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=light_gray,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=light_gray,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=light_gray,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=light_gray,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=light_gray,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=light_gray,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=light_gray,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=light_gray,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=light_gray,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=light_gray,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=light_gray,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=light_gray,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=light_gray,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=light_gray,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=light_gray,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=light_gray,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=cyan,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=cyan,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=cyan,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=cyan,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=cyan,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=cyan,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=cyan,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=cyan,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=cyan,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=cyan,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=cyan,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=cyan,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=cyan,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=cyan,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=cyan,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=cyan,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=purple,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=purple,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=purple,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=purple,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=purple,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=purple,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=purple,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=purple,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=purple,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=purple,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=purple,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=purple,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=purple,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=purple,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=purple,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=purple,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=blue,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=blue,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=blue,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=blue,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=blue,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=blue,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=blue,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=blue,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=blue,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=blue,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=blue,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=blue,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=blue,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=blue,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=blue,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=blue,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=brown,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=brown,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=brown,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=brown,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=brown,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=brown,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=brown,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=brown,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=brown,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=brown,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=brown,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=brown,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=brown,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=brown,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=brown,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=brown,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=green,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=green,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=green,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=green,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=green,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=green,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=green,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=green,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=green,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=green,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=green,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=green,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=green,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=green,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=green,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=green,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=red,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=red,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=red,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=red,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=red,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=red,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=red,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=red,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=red,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=red,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=red,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=red,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=red,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=red,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=red,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=red,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    },
+    "color=black,facing=north,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single"
+    },
+    "color=black,facing=east,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 90
+    },
+    "color=black,facing=south,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 180
+    },
+    "color=black,facing=west,shape=single": {
+      "model": "noithat:block/cedar_sauna_bench_single",
+      "y": 270
+    },
+    "color=black,facing=north,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left"
+    },
+    "color=black,facing=east,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 90
+    },
+    "color=black,facing=south,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 180
+    },
+    "color=black,facing=west,shape=left": {
+      "model": "noithat:block/cedar_sauna_bench_left",
+      "y": 270
+    },
+    "color=black,facing=north,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle"
+    },
+    "color=black,facing=east,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 90
+    },
+    "color=black,facing=south,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 180
+    },
+    "color=black,facing=west,shape=middle": {
+      "model": "noithat:block/cedar_sauna_bench_middle",
+      "y": 270
+    },
+    "color=black,facing=north,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right"
+    },
+    "color=black,facing=east,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 90
+    },
+    "color=black,facing=south,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 180
+    },
+    "color=black,facing=west,shape=right": {
+      "model": "noithat:block/cedar_sauna_bench_right",
+      "y": 270
+    }
+  }
+}

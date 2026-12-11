@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/zabuton_floor_cushion",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16351261
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+
+loom {
+    mods {
+        noithat {
+            sourceSet sourceSets.main
+        }
+        noithat_test {
+            sourceSet sourceSets.gametest
+        }
+    }
+    runs {
+        gametest {
+            server()
+            name = 'NoiThat GameTests'
+            source sourceSets.gametest
+            runDir 'build/gametest'
+            vmArg '-Dfabric-api.gametest'
+            vmArg '-Dfabric-api.gametest.report-file=' + project.layout.buildDirectory.file('reports/gametest/results.xml').get().asFile.absolutePath
+        }
+        visualTest {
+            client()
+            source sourceSets.gametest
+            name = 'NoiThat Visual Showcase'
+            vmArg '-Dnoithat.visual_test=true'
+            programArgs '--width', '1600', '--height', '900', '--username', 'NoiThatStudio'
+            runDir 'build/visualtest'
+        }
+        buildHouseMap {
+            client()
+            source sourceSets.gametest
+            name = 'NeoForma Build House Map'
+            vmArg '-Dnoithat.build_house_map=true'
+            programArgs '--width', '1600', '--height', '900', '--username', 'NoiThatStudio'
+            runDir 'build/housemap'
+        }
+        recordVideoDemo {
+            client()
+            source sourceSets.gametest
+            name = 'NeoForma Video Demo'
+            vmArg '-Dnoithat.record_video=true'
+            programArgs '--width', '1600', '--height', '900', '--username', 'NoiThatStudio'
+            runDir 'build/videodemo'
+        }
+        recordShortsDemo {
+            client()
+            source sourceSets.gametest
+            name = 'NeoForma Shorts Video Demo'
+            vmArg '-Dnoithat.record_shorts=true'
+            programArgs '--width', '540', '--height', '960', '--username', 'NoiThatStudio'
+            runDir 'build/shortsdemo'
+        }
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = 'UTF-8'
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}

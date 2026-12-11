@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/painting_canvas",
+    "b": "noithat:block/brass_metal",
+    "p": "noithat:block/painting_canvas"
+  },
+  "elements": [
+    {
+      "from": [2, 3, 14.5],
+      "to": [14, 13, 16],
+      "faces": {
+        "north": {"texture": "#b"},
+        "east": {"texture": "#b"},
+        "south": {"texture": "#b"},
+        "west": {"texture": "#b"},
+        "up": {"texture": "#b"},
+        "down": {"texture": "#b"}
+      }
+    },
+    {
+      "from": [3, 4, 14.2],
+      "to": [13, 12, 15],
+      "faces": {
+        "north": {"texture": "#p"},
+        "east": {"texture": "#p"},
+        "south": {"texture": "#p"},
+        "west": {"texture": "#p"},
+        "up": {"texture": "#p"},
+        "down": {"texture": "#p"}
+      }
+    }
+  ]
+}

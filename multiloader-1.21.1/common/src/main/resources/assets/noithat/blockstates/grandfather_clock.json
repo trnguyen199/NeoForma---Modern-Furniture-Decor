@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/grandfather_clock"},
+    "facing=east": {"model": "noithat:block/grandfather_clock", "y": 90},
+    "facing=south": {"model": "noithat:block/grandfather_clock", "y": 180},
+    "facing=west": {"model": "noithat:block/grandfather_clock", "y": 270}
+  }
+}

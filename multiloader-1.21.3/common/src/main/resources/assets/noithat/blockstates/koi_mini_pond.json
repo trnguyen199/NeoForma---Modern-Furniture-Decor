@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,water_filled=false": {
+      "model": "noithat:block/koi_mini_pond_empty"
+    },
+    "facing=east,water_filled=false": {
+      "model": "noithat:block/koi_mini_pond_empty",
+      "y": 90
+    },
+    "facing=south,water_filled=false": {
+      "model": "noithat:block/koi_mini_pond_empty",
+      "y": 180
+    },
+    "facing=west,water_filled=false": {
+      "model": "noithat:block/koi_mini_pond_empty",
+      "y": 270
+    },
+    "facing=north,water_filled=true": {
+      "model": "noithat:block/koi_mini_pond_filled"
+    },
+    "facing=east,water_filled=true": {
+      "model": "noithat:block/koi_mini_pond_filled",
+      "y": 90
+    },
+    "facing=south,water_filled=true": {
+      "model": "noithat:block/koi_mini_pond_filled",
+      "y": 180
+    },
+    "facing=west,water_filled=true": {
+      "model": "noithat:block/koi_mini_pond_filled",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/indoor_potted_plant"},
+    "facing=east": {"model": "noithat:block/indoor_potted_plant", "y": 90},
+    "facing=south": {"model": "noithat:block/indoor_potted_plant", "y": 180},
+    "facing=west": {"model": "noithat:block/indoor_potted_plant", "y": 270}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "noithat:item/garden_swing",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 5143102
+      }
+    ]
+  }
+}

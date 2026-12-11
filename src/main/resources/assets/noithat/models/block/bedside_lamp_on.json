@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "noithat:block/lamp_shade_lit",
+    "neck": "noithat:block/brass_metal",
+    "base": "noithat:block/dark_wood",
+    "shade": "noithat:block/lamp_shade_lit"
+  },
+  "elements": [
+    {
+      "from": [4, 0, 4],
+      "to": [12, 2, 12],
+      "faces": {
+        "north": {"texture": "#base"},
+        "east": {"texture": "#base"},
+        "south": {"texture": "#base"},
+        "west": {"texture": "#base"},
+        "up": {"texture": "#base"},
+        "down": {"texture": "#base"}
+      }
+    },
+    {
+      "from": [7, 2, 7],
+      "to": [9, 6, 9],
+      "faces": {
+        "north": {"texture": "#neck"},
+        "east": {"texture": "#neck"},
+        "south": {"texture": "#neck"},
+        "west": {"texture": "#neck"},
+        "up": {"texture": "#neck"},
+        "down": {"texture": "#neck"}
+      }
+    },
+    {
+      "from": [3, 6, 3],
+      "to": [13, 13, 13],
+      "shade": false,
+      "faces": {
+        "north": {"texture": "#shade", "tintindex": 0},
+        "east": {"texture": "#shade", "tintindex": 0},
+        "south": {"texture": "#shade", "tintindex": 0},
+        "west": {"texture": "#shade", "tintindex": 0},
+        "up": {"texture": "#shade", "tintindex": 0},
+        "down": {"texture": "#shade", "tintindex": 0}
+      }
+    }
+  ]
+}

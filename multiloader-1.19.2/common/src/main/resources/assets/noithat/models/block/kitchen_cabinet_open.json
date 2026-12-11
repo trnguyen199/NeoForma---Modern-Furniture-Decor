@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "top": "noithat:block/marble_counter",
+    "particle": "noithat:block/oak_frame",
+    "front": "noithat:block/cabinet_front",
+    "wood": "noithat:block/oak_frame"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 3],
+      "to": [16, 14, 16],
+      "faces": {
+        "north": {"texture": "#wood"},
+        "east": {"texture": "#wood"},
+        "south": {"texture": "#wood"},
+        "west": {"texture": "#wood"},
+        "up": {"texture": "#wood"},
+        "down": {"texture": "#wood"}
+      }
+    },
+    {
+      "from": [0, 14, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"texture": "#top"},
+        "east": {"texture": "#top"},
+        "south": {"texture": "#top"},
+        "west": {"texture": "#top"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#top"}
+      }
+    },
+    {
+      "from": [0, 0.5, -5],
+      "to": [1.5, 13.5, 3],
+      "faces": {
+        "north": {"texture": "#front"},
+        "east": {"texture": "#front"},
+        "south": {"texture": "#front"},
+        "west": {"texture": "#front"},
+        "up": {"texture": "#front"},
+        "down": {"texture": "#front"}
+      }
+    }
+  ]
+}

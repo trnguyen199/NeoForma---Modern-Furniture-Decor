@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "color=white,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=white,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=orange,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=orange,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=magenta,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=magenta,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=light_blue,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=light_blue,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=yellow,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=yellow,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=lime,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=lime,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=pink,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=pink,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=gray,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=gray,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=light_gray,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=light_gray,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=cyan,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=cyan,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=purple,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=purple,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=blue,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=blue,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=brown,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=brown,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=green,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=green,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=red,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=red,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    },
+    "color=black,half=lower": {
+      "model": "noithat:block/patio_umbrella_table_lower"
+    },
+    "color=black,half=upper": {
+      "model": "noithat:block/patio_umbrella_table_upper"
+    }
+  }
+}

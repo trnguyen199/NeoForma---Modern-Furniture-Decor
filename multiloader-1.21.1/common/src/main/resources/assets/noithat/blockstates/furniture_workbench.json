@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "noithat:block/furniture_workbench"},
+    "facing=east": {"model": "noithat:block/furniture_workbench", "y": 90},
+    "facing=south": {"model": "noithat:block/furniture_workbench", "y": 180},
+    "facing=west": {"model": "noithat:block/furniture_workbench", "y": 270}
+  }
+}
